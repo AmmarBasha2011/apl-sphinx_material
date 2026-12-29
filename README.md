@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة sphinx_material للغة APL
 
 مكتبة sphinx_material للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sphinx_material`.
